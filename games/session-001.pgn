@@ -1,0 +1,22 @@
+[Event "Coach session 1 — London into IQP"]
+[Site "Hermes study board"]
+[Date "2026-12-03"]
+[White "Terry"]
+[Black "Hermes"]
+[Result "*"]
+
+1. d4 d5 2. Bf4 Nf6 3. Nf3 c5 4. e3 cxd4 5. exd4 Nc6
+6. c3 Bg4 7. Be2 e6 8. Nbd2 Bd6 9. Bg3 O-O 10. O-O Bxg3
+11. hxg3 Re8 12. Ne5 Nxe5 13. dxe5 Bxe2 14. Qxe2 Nd7
+15. Rfe1 f6 16. exf6 Nxf6 17. Rad1 Qb6 *
+
+; FEN (White to move, 18th move): r3r1k1/pp4pp/1q2pn2/3p4/8/2P3P1/PP1NQPP1/3RR1K1 w - - 2 18
+; Status: White to move. Candidate 18th moves discussed: 18.Qc2 (calm; battery b1-h7, kills b2 ghost)
+;   or 18.c4 dxc4 19.dxc4 (2v1 on d5: c4-pawn + Rd1 vs e6; knife-fight alternative 19.d5).
+; Key facts: White e5 & Black e4 are PERMANENT pawn-proof outposts (mirror palaces).
+;   Nd2 = sheriff of e4. e6 backward (1 attacker Re1 vs 3 defenders). d5 = 1v1, summit of the war.
+;   b2 "threat" is a phantom (Qe2 defends). Black's counterplay: ...Ne4 breaks, ...b5, g-side pawns loose.
+; Lessons this game (Terry, ~1550): universal-vs-reactive timing; IQP tempo currency; outpost
+;   ownership; pawns=plan (hxg3 keeps f4-f5); Rfe1 not Rae1 (keep Rd1 lane); count threats before
+;   defending (b2 phantom twice); pieces legalize pawn moves (c4 after Rad1... except 19.dxc4 not
+;   Nxc4, and Rd7 was illegal — own d4 pawn blocks the file).

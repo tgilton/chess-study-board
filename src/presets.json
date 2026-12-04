@@ -1,0 +1,195 @@
+{
+ "— free play —": {
+  "moves": [],
+  "comments": {},
+  "plan": ""
+ },
+ "London — vs QGD (main line)": {
+  "moves": [
+   "d4",
+   "d5",
+   "Bf4",
+   "Nf6",
+   "e3",
+   "c5",
+   "c3",
+   "Nc6",
+   "Nd2",
+   "e6",
+   "Ngf3",
+   "Bd6",
+   "Bg3",
+   "O-O",
+   "Bd3",
+   "Nh5",
+   "dxc5",
+   "Bxg3",
+   "hxg3"
+  ],
+  "comments": {
+   "1": "Grab the center. Everything in this repertoire starts here — no move-order worries.",
+   "3": "THE London move. The bishop leaves before e3 shuts it in. This is the one piece you want developed early — the whole opening exists to get this bishop out first.",
+   "5": "Solid. The c3–d4–e3 chain is a wall, and the normally-'bad' c1-bishop is already outside it.",
+   "7": "Reinforce d4. Rule: d4 must always have a defender. Now ...dxc4 just opens the c-file for you.",
+   "9": "Knight to d2, not c3 — keeps the c3 square free for the pawn and keeps c2-c3 possible. This knight often reroutes d2-b3-c5.",
+   "11": "Develop the other knight; by now the system is nearly finished: pawns c3/d4/e3, bishops d3/f4, knights f3/d2, castles next.",
+   "13": "Offer the trade ON YOUR TERMS. If Black takes on g3, you recapture hxg3: the h-file opens for your rook — a permanent positional gift.",
+   "15": "The classic battery: Bd3 + Qc2 stare at h7. Add Ne5 and f4 and you have the standard London kingside attack.",
+   "16": "Black's critical test — the knight jumps out to challenge your good bishop before your attack is ready.",
+   "17": "The subtle answer. Temporarily surrender the center to deflect the bishop from covering g3.",
+   "19": "Yes, doubled pawns. In exchange: an open h-file for the attack, and Black's knight on h5 is slightly offside. This one position is basically the whole 'theory tax' of the London — learn it once and you're exempt forever."
+  },
+  "plan": "White's plans from here: Ne5, f4 (or g4 to trap the h5-knight), and a pawn storm at Black's king. If Black castles queenside or never castles, switch to the slow squeeze: b4-b5 minority attack on the queenside. Favorite squares: knight → e5, bishop → h7, rook → h-file."
+ },
+ "London — vs King's Indian": {
+  "moves": [
+   "d4",
+   "Nf6",
+   "Bf4",
+   "g6",
+   "e3",
+   "Bg7",
+   "Nf3",
+   "O-O",
+   "Be2",
+   "d6",
+   "h3",
+   "c5",
+   "O-O",
+   "Nc6",
+   "dxc5"
+  ],
+  "comments": {
+   "2": "The King's Indian: Black concedes the center and fianchettoes, planning ...e5 and a kingside surge. The London handles it well precisely because your bishop is already safe on f4.",
+   "9": "Against the KID the bishop goes to e2, not d3 — the d3 square gets hit by ...e5/...e4 pawn kicks later. Solid, nothing to memorize.",
+   "11": "The KID player's favorite trick is ...Nh5 harassing the f4-bishop. h3 means you answer with Bh2 and KEEP your best piece. A tiny move with a real point.",
+   "15": "A principled moment: release the tension before ...c4 clamps the queenside. Trade into an open position where Black's fianchettoed bishop suddenly has nothing to bite on."
+  },
+  "plan": "After dxc5: recapture with the queen, park a knight on d4, put a rook on d1 — simple, annoying pressure. General KID rule: stay compact, never panic about their ...e5/...e4 space grabs, and hit back with c4 or f3-e4 yourself when the moment comes."
+ },
+ "Caro-Kann — Advance (your main line)": {
+  "moves": [
+   "e4",
+   "c6",
+   "d4",
+   "d5",
+   "e5",
+   "Bf5",
+   "h4",
+   "h6",
+   "Nf3",
+   "e6",
+   "Be2",
+   "Nd7",
+   "O-O",
+   "c5"
+  ],
+  "comments": {
+   "1": "The Caro idea: support ...d5 with a pawn. Unlike the French, your light-squared bishop is NOT doomed to rot behind the e6-pawn.",
+   "3": "The classical response — White takes the center and dares you to challenge it. This exact position after 3 moves is where the whole Caro career lives.",
+   "5": "THE move of the opening — the bishop leaves BEFORE ...e6. If White ignores it, Black is simply better-developed than in any French. You will never again be stuck with a bad Caro bishop. Play ...Bf5 and ...h6 like clockwork.",
+   "6": "THE move of the opening — the bishop leaves BEFORE ...e6. If White ignores it, Black is simply better developed than in any French. You will never again be stuck with a bad Caro bishop.",
+   "7": "White threatens g4 to trap the bishop — this is forced-looking but principled: ...h6 gives the bishop a home on h7. Play ...h6 almost automatically; it's part of the system.",
+   "11": "Develop toward the center; this knight reroutes to b6 (pressuring d5/c4) or to g6 via e7 to attack e5. The f5-bishop is your 'free' piece — never trade it for a knight without a serious reason.",
+   "14": "The thematic counterstrike: hit d4, the base of White's chain. The one moment in the opening that requires timing — and you've hit it exactly right."
+  },
+  "plan": "Black's standing plan: pile pressure on d4 (...Nc6, ...Qb6), then strike e5 with ...f6 at the right moment. Knights eye e4 and c4. Watch for ...g5!? pawn storms on the kingside in some lines. The position is French-like but with your bishop free — you're playing the good half of a French."
+ },
+ "Caro-Kann — Exchange": {
+  "moves": [
+   "e4",
+   "c6",
+   "d4",
+   "d5",
+   "exd5",
+   "cxd5",
+   "Bd3",
+   "Nc6",
+   "c3",
+   "Nf6",
+   "Bf4",
+   "Bg4",
+   "Qb3",
+   "Na5"
+  ],
+  "comments": {
+   "5": "White releases the tension. Symmetric pawns, but White moves first — your task for the next 10 moves is just to develop actively.",
+   "7": "Classical try: aim at g6, plan to meet ...Bf5 with Bxf5. No danger if you develop.",
+   "12": "The bishop really can reach g4 in this line: your d-pawn arrived from c6, so d7 is empty and the c8–h3 diagonal is clear. This is a real 'Caro with the bad bishop removed' position.",
+   "13": "The critical move — b7 and d5 are hit at the same time. Every Caro player must know this moment.",
+   "14": "The famous resource: attack the queen! 8.Qa4+ Nc6 9.Qb3 Na5 repeats, so White must allow the draw or misplace the queen on b4. Memorize just this one trick and the Exchange is risk-free."
+  },
+  "plan": "Simple development to healthy positions: ...e6, ...Bd6, ...O-O, rooks to c8 and possibly a knight shuffle ...Nc6-b4 or ...Ne4. Symmetric + active pieces = the Caro promise: you lose nothing, and tired opponents lose to you."
+ },
+ "Caro-Kann — Panov (IQP)": {
+  "moves": [
+   "e4",
+   "c6",
+   "d4",
+   "d5",
+   "exd5",
+   "cxd5",
+   "c4",
+   "Nf6",
+   "Nc3",
+   "e6",
+   "Nf3",
+   "Be7"
+  ],
+  "comments": {
+   "7": "The Panov: White aims for an isolated queen's pawn (IQP) middlegame — space and attacking chances vs a permanent weakness. Sounds scary; it's actually the most PLAN-driven position in chess.",
+   "10": "Rule 1: ...e6 early. Taking an isolated d-pawn is fine — being in check when it happens is not.",
+   "12": "Develop calmly. Do NOT grab on c4 yet; take it only when you can give it right back with ...Bxc5 to complete development."
+  },
+  "plan": "Two rules for the whole middlegame: (1) put a rook on d8 staring at the isolated pawn and plant a knight on d5 — the perfect blockader; (2) trade pieces, not pawns — every exchange drains the IQP player's attacking fuel. If d4 gets isolated and blockaded, you just grind. Zero memorization, pure strategy."
+ },
+ "Scandinavian (1.e4 d5)": {
+  "moves": [
+   "e4",
+   "d5",
+   "exd5",
+   "Qxd5",
+   "Nc3",
+   "Qa5",
+   "d4",
+   "Nf6",
+   "Nf3",
+   "c6",
+   "Bc4",
+   "Bf5"
+  ],
+  "comments": {
+   "1": "You decide the game on move one — no book, no prep, no surprises. This is the lowest-theory reply to 1.e4 that exists.",
+   "5": "Nc3 comes with tempo — this is the tax the Scandinavian charges. Your queen needs a good square:",
+   "6": "...Qa5 (safe, classical) or ...Qd6 (trendy, solid) — pick ONE and always play it. The queen is temporarily 'out on a limb', and the entire opening is about proving it was worth it.",
+   "10": "Give the queen an escape to c7 and prepare ...b5 expansion. ...c6 is part of every setup here.",
+   "12": "Develop the last problem piece to an active square. In the Scandinavian the light-squared bishop usually gets out fine — a big reason the opening works."
+  },
+  "plan": "One setup vs nearly everything: ...c6, ...Bf5, ...e6, ...Nbd7, ...Be7, ...O-O. Then hit back with ...c5 or ...e5 when White overextends. The two things to watch: Nd2-b3 or Bd2 ideas chasing your queen (always have ...Qc7/...Qd8 ready), and pawn storms with e5–e6. That's genuinely the whole opening."
+ },
+ "Pirc / Modern (...d6)": {
+  "moves": [
+   "e4",
+   "d6",
+   "d4",
+   "Nf6",
+   "Nc3",
+   "g6",
+   "f4",
+   "Bg7",
+   "Nf3",
+   "O-O",
+   "Be2",
+   "c6",
+   "O-O"
+  ],
+  "comments": {
+   "1": "The hypermodern bargain: hand White a big pawn center, then attack it from the flanks. Low memory, high understanding — the 'feel' opening.",
+   "6": "The Modern fianchetto. Your g7-bishop bites at nothing for 20 moves and then decides the game. Patience is the price.",
+   "7": "The Austrian Attack — White's most aggressive setup and the perfect stress test. If you can handle THIS, the quiet lines are a walk.",
+   "12": "A deep little move: it gives the queen a retreat (...Qc7/...Qe8), supports ...b5, and keeps BOTH ...e5 and ...d5 breaks available. The Pirc is about keeping your options until White commits.",
+   "13": "White completes development quietly. Now the real game starts — this is where you learn the Pirc, one plan at a time."
+  },
+  "plan": "Three levers against White's center — pick ONE per game, never all at once: (1) ...c6 + ...d5 (the classic strike), (2) ...e5 (tactical, needs calculation), (3) the slow queenside grind ...a6/...b5/...b4. Meanwhile respect White's kingside: g4–g5 and h4–h5. Your Nf6 is the shield — when it gets kicked, decide where it lands (...d7, ...e4, ...h5) before White decides for you."
+ }
+}
